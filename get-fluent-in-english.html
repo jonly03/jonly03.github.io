@@ -146,6 +146,7 @@
 .px .px-pill.px-hot{background:var(--px-terra);color:#fff}
 .px .px-card h3{font-size:1.85rem;font-weight:800;margin-top:2px}
 .px .px-card .px-for{color:var(--px-muted);font-size:.95rem;margin-top:6px}
+.px a.loom-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .px .px-price{margin:20px 0 4px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .px .px-price .px-amt{font-family:"IBM Plex Mono",monospace;font-size:2.35rem;font-weight:700;letter-spacing:-.04em;line-height:1}
 .px .px-price .px-per{color:var(--px-muted);font-weight:600;font-size:.92rem}
@@ -274,31 +275,27 @@
 <div class="px" id="pricing">
 <header class="px-intro">
     <div>
-      <h2>English fluency coaching, <em>priced plainly.</em></h2>
-      <p class="px-lede">No “DM me for pricing.” Pick <strong>1:1 or a pod</strong>, pick <strong>Full or Lite</strong>, and check the price for where you live. Every option starts the same way — with a voice note.</p>
+      <h2>English fluency coaching — <em>two ways in.</em></h2>
+      <p class="px-lede">Pick <strong>1:1 or a pod</strong>, pick <strong>Full or Lite</strong>. Prices are not posted — yours is quoted in your free intro chat, <strong>after</strong> I hear your intro <a class="loom-link" href="https://www.loom.com" target="_blank" rel="noopener">Loom</a> and know where you are starting from. Rates are set per cohort and locked in when you enroll. Every option starts the same way — with you speaking.</p>
     </div>
-    <div class="px-toggle-box" aria-label="Choose your market">
-      <p class="px-label">Show prices for</p>
-      <h3 id="marketTitle">Diaspora</h3>
-      <p class="px-sub" id="marketSub">Outside Rwanda — priced in US dollars.</p>
-      <div class="px-seg" role="group" aria-label="Market">
-        <button type="button" id="btnDiaspora" aria-pressed="true">Diaspora · $</button>
-        <button type="button" id="btnLocal" aria-pressed="false">Rwanda · RWF</button>
-      </div>
-      <p class="px-market-note" id="marketNote">Local pricing will be re-anchored country by country as coaching expands beyond Rwanda — not just converted from dollars.</p>
+    <div class="px-toggle-box" aria-label="How pricing works">
+      <p class="px-label">Pricing</p>
+      <h3>Quoted, not posted</h3>
+      <p class="px-sub">Send your intro <a class="loom-link" href="https://www.loom.com" target="_blank" rel="noopener">Loom</a> → I listen and reply → we talk → you get your price.</p>
+      <p class="px-market-note">Your rate is set for your cohort and locked when you enroll — it does not change under you. Enrolled students keep the rate they joined at.</p>
     </div>
   </header>
 
-  <section class="px-ladder" aria-label="Price ladder">
+  <section class="px-ladder" aria-label="Program ladder">
     <div class="px-ladder-head">
       <h2>The ladder, at a glance</h2>
       <span>Start Lite, step up to Full — or step down in a busy season instead of quitting.</span>
     </div>
     <div class="px-ladder-track">
-      <div class="px-rung"><b data-price data-d="$60" data-l="50,000 RWF">$60</b><span>Pod Lite · per person / mo</span></div>
-      <div class="px-rung"><b data-price data-d="$115" data-l="95,000 RWF">$115</b><span>Pod Full · per person / mo</span></div>
-      <div class="px-rung"><b data-price data-d="$230" data-l="160,000 RWF">$230</b><span>1:1 Lite · per month</span></div>
-      <div class="px-rung"><b data-price data-d="$450" data-l="315,000 RWF">$450</b><span>1:1 Full · per month</span></div>
+      <div class="px-rung"><b>Pod Lite</b><span>Per person · lightest rhythm</span></div>
+      <div class="px-rung"><b>Pod Full</b><span>Per person · weekly rep</span></div>
+      <div class="px-rung"><b>1:1 Lite</b><span>Just you · flexible pace</span></div>
+      <div class="px-rung"><b>1:1 Full</b><span>Just you · most personal</span></div>
     </div>
   </section>
 
@@ -316,8 +313,8 @@
       <article class="px-card px-featured">
         <div class="px-card-top"><h3>1:1 Full</h3><span class="px-pill px-hot">Most personal</span></div>
         <p class="px-for">For a serious fluency goal — work, interviews, relocation, or speaking with confidence every day.</p>
-        <div class="px-price"><span class="px-amt" data-price data-d="$450" data-l="315,000 RWF">$450</span><span class="px-per">/ month</span></div>
-        <p class="px-price-alt">That is <b data-price data-d="$450 in USD" data-l="≈ $225 at 1,400 RWF / $">$450 in USD</b> · about 11 hours of coach time a month</p>
+        <div class="px-price"><span class="px-amt" style="font-size:1.35rem">Quoted in your intro chat</span></div>
+        <p class="px-price-alt">About <b>11 hours of coach time a month</b> · your rate is locked when you enroll</p>
         <ul class="px-includes">
           <li><span><b>Weekly 1:1 call</b> — 60 minutes, every week</span></li>
           <li><span><b>Daily weekday voice notes</b> — you speak every day, not just on call days</span></li>
@@ -331,15 +328,15 @@
           <div><span>Feedback</span><b>Every note, personally</b></div>
           <div><span>Coach time</span><b>~11 hrs / mo</b></div>
         </div>
-        <a class="px-cta" href="https://wa.me/17744344547?text=Hi%2C%20I%27m%20interested%20in%201%3A1%20Full%20coaching.%20Here%27s%20my%20intro%20voice%20note%3A" target="_blank" rel="noopener">Start with a voice note →</a>
-        <p class="px-small">Free intro chat first. Payment is sorted in that chat.</p>
+        <a class="px-cta" href="https://wa.me/17744344547?text=Hi%2C%20Hi!%20Here%27s%20my%20intro%20Loom%20link%20%281%3A1%20Full%29%3A%20" target="_blank" rel="noopener">Send me your Loom intro link →</a>
+        <p class="px-small">Free intro chat first — your price is quoted there, after I hear your <a class="loom-link" href="https://www.loom.com" target="_blank" rel="noopener">Loom</a>.</p>
       </article>
 
       <article class="px-card">
         <div class="px-card-top"><h3>1:1 Lite</h3><span class="px-pill">Flexible pace</span></div>
-        <p class="px-for">For steady progress on a tighter budget or a busier schedule — same coach, same curriculum, lighter rhythm.</p>
-        <div class="px-price"><span class="px-amt" data-price data-d="$230" data-l="160,000 RWF">$230</span><span class="px-per">/ month</span></div>
-        <p class="px-price-alt">That is <b data-price data-d="$230 in USD" data-l="≈ $114 at 1,400 RWF / $">$230 in USD</b> · about 5¾ hours of coach time a month</p>
+        <p class="px-for">For steady progress on a busier schedule — same coach, same curriculum, lighter rhythm.</p>
+        <div class="px-price"><span class="px-amt" style="font-size:1.35rem">Quoted in your intro chat</span></div>
+        <p class="px-price-alt">About <b>5¾ hours of coach time a month</b> · your rate is locked when you enroll</p>
         <ul class="px-includes">
           <li><span><b>2 calls a month</b> — 60 minutes, every other week</span></li>
           <li><span><b>Voice-note feedback 3× a week</b> — regular speaking practice with real replies</span></li>
@@ -353,8 +350,8 @@
           <div><span>Feedback</span><b>On practice days</b></div>
           <div><span>Coach time</span><b>~5¾ hrs / mo</b></div>
         </div>
-        <a class="px-cta px-secondary" href="https://wa.me/17744344547?text=Hi%2C%20I%27m%20interested%20in%201%3A1%20Lite%20coaching.%20Here%27s%20my%20intro%20voice%20note%3A" target="_blank" rel="noopener">Start with a voice note →</a>
-        <p class="px-small">Free intro chat first. Payment is sorted in that chat.</p>
+        <a class="px-cta px-secondary" href="https://wa.me/17744344547?text=Hi%2C%20Hi!%20Here%27s%20my%20intro%20Loom%20link%20%281%3A1%20Lite%29%3A%20" target="_blank" rel="noopener">Send me your Loom intro link →</a>
+        <p class="px-small">Free intro chat first — your price is quoted there, after I hear your <a class="loom-link" href="https://www.loom.com" target="_blank" rel="noopener">Loom</a>.</p>
       </article>
     </div>
   </section>
@@ -363,8 +360,8 @@
   <section class="px-section" id="pods">
     <div class="px-section-head">
       <div>
-        <h2>Pods — <em>learn together, pay less</em></h2>
-        <p>A small group matched by level and schedule. You still speak every week and get the coach’s deep feedback — on a rotation, so the price per person stays low.</p>
+        <h2>Pods — <em>learn together</em></h2>
+        <p>A small group matched by level and schedule. You still speak every week and get the coach’s deep feedback — on a rotation, so a real coach stays within reach for everyone.</p>
       </div>
       <img src="pricing-pod.webp" alt="Illustration of a small group around a table for a tactical book review, books open" />
     </div>
@@ -373,14 +370,14 @@
       <article class="px-card px-featured">
         <div class="px-card-top"><h3>Pod Full</h3><span class="px-pill px-hot">Best value</span></div>
         <p class="px-for">For learners who want a weekly speaking rep, a book to anchor it, and a group that shows up.</p>
-        <div class="px-price"><span class="px-amt" data-price data-d="$115" data-l="95,000 RWF">$115</span><span class="px-per">/ person / month</span></div>
-        <p class="px-price-alt" data-price data-d="Pods of 4–8 · or pool a diaspora pod below" data-l="Pods of 4–8 · standard per-person price in Rwanda">Pods of 4–8 · or pool a diaspora pod below</p>
+        <div class="px-price"><span class="px-amt" style="font-size:1.35rem">Quoted in your intro chat</span></div>
+        <p class="px-price-alt">Pods of 4–8 · quoted per person · or pool a pod below</p>
         <ul class="px-includes">
           <li><span><b>Weekly tactical book review call</b> — the book carries the curriculum</span></li>
           <li><span><b>Guaranteed airtime:</b> 5 min talking + 2 min Q&amp;A for every person, every week — nobody hides</span></li>
           <li><span><b>Daily practice thread</b> with the pod watching</span></li>
           <li><span><b>Capped rotation feedback</b> — a deep, full reply on your spotlight day in the cycle</span></li>
-          <li><span><b>Matched by level + schedule</b>, same price for everyone in the pod</span></li>
+          <li><span><b>Matched by level + schedule</b>, same rate for everyone in the pod</span></li>
         </ul>
         <div class="px-cadence">
           <div><span>Calls</span><b>Weekly, 28–56 min</b></div>
@@ -388,20 +385,20 @@
           <div><span>Feedback</span><b>On your rotation day</b></div>
           <div><span>Pod size</span><b>4–8 people</b></div>
         </div>
-        <a class="px-cta" href="https://wa.me/17744344547?text=Hi%2C%20I%27m%20interested%20in%20Pod%20Full%20coaching.%20Here%27s%20my%20intro%20voice%20note%3A" target="_blank" rel="noopener">Start with a voice note →</a>
+        <a class="px-cta" href="https://wa.me/17744344547?text=Hi%2C%20Hi!%20Here%27s%20my%20intro%20Loom%20link%20%28Pod%20Full%29%3A%20" target="_blank" rel="noopener">Send me your Loom intro link →</a>
         <p class="px-small">Pods launch when the group is assembled — see the pool below.</p>
       </article>
 
       <article class="px-card">
         <div class="px-card-top"><h3>Pod Lite</h3><span class="px-pill">Lowest entry</span></div>
-        <p class="px-for">The easiest way in. A lighter rhythm, the same book-review format, at the lowest price on the ladder.</p>
-        <div class="px-price"><span class="px-amt" data-price data-d="$60" data-l="50,000 RWF">$60</span><span class="px-per">/ person / month</span></div>
-        <p class="px-price-alt" data-price data-d="Pods of 4–8 · or build a pooled pod below" data-l="In Rwanda, below Action College Normal group classes at ~67,000 RWF / mo">Pods of 4–8 · or build a pooled pod below</p>
+        <p class="px-for">The easiest way in. A lighter rhythm, the same book-review format, the lightest commitment on the ladder.</p>
+        <div class="px-price"><span class="px-amt" style="font-size:1.35rem">Quoted in your intro chat</span></div>
+        <p class="px-price-alt">Pods of 4–8 · quoted per person · or build a pooled pod below</p>
         <ul class="px-includes">
           <li><span><b>Book-review call every other week</b> — 5 min talking + 2 min Q&amp;A per person</span></li>
           <li><span><b>Practice thread</b> with the pod between calls</span></li>
           <li><span><b>Rotation feedback, 2× a week across the pod</b> — your deep reply on your spotlight day</span></li>
-          <li><span><b>Matched by level + schedule</b>, same price for everyone in the pod</span></li>
+          <li><span><b>Matched by level + schedule</b>, same rate for everyone in the pod</span></li>
           <li><span><b>Upgrade to Pod Full</b> when you want a weekly rep</span></li>
         </ul>
         <div class="px-cadence">
@@ -410,7 +407,7 @@
           <div><span>Feedback</span><b>On your rotation day</b></div>
           <div><span>Pod size</span><b>4–8 people</b></div>
         </div>
-        <a class="px-cta px-secondary" href="https://wa.me/17744344547?text=Hi%2C%20I%27m%20interested%20in%20Pod%20Lite%20coaching.%20Here%27s%20my%20intro%20voice%20note%3A" target="_blank" rel="noopener">Start with a voice note →</a>
+        <a class="px-cta px-secondary" href="https://wa.me/17744344547?text=Hi%2C%20Hi!%20Here%27s%20my%20intro%20Loom%20link%20%28Pod%20Lite%29%3A%20" target="_blank" rel="noopener">Send me your Loom intro link →</a>
         <p class="px-small">Pods launch when the group is assembled — see the pool below.</p>
       </article>
     </div>
@@ -418,27 +415,27 @@
 
   <!-- Pod pool -->
   <section class="px-pool" id="pool">
-    <h2>Can’t do the full price alone? <em>Pool a pod.</em></h2>
-    <p class="px-intro-p">The cards above are the standard per-person pod prices. If 1:1 is out of reach, diaspora learners can pool a pod instead — a pooled pod launches when the group reaches about <strong>$400 a month together</strong>, so what each person pays depends on how many people share it. Smaller pod, more feedback and more airtime. Larger pod, lower price each. In Rwanda, pods run at the card prices — <strong>95,000 RWF for Pod Full, 50,000 RWF for Pod Lite</strong>.</p>
+    <h2>Can’t do it alone? <em>Pool a pod.</em></h2>
+    <p class="px-intro-p">If 1:1 is out of reach, bring your own pod — friends, siblings, coworkers — and split the coaching between you. What each person pays depends on how many people share it: smaller pod, more feedback and more airtime; larger pod, less per person. Your per-person quote comes in the intro chat, once I know your group’s size and level.</p>
     <div class="px-pool-grid">
       <div class="px-pool-example">
-        <div class="px-math">2 × $200 <span>= $400</span></div>
-        <h3>Diaspora duo</h3>
-        <p>Two people who can each do $200 start a pod tomorrow — no waiting for eight. Feedback every 2 days in the rotation.</p>
+        <div class="px-math">2 <span>people</span></div>
+        <h3>Duo</h3>
+        <p>Two people pool together and start tomorrow — no waiting for eight. Feedback every 2 days in the rotation.</p>
       </div>
       <div class="px-pool-example">
-        <div class="px-math">4 × $100 <span>= $400</span></div>
-        <h3>Diaspora pod of four</h3>
-        <p>Four people at $100 each reach the same floor. Feedback every 4 days, more voices in the book review.</p>
+        <div class="px-math">4 <span>people</span></div>
+        <h3>Pod of four</h3>
+        <p>Four people sharing one pod. Feedback every 4 days, more voices in the book review.</p>
       </div>
       <div class="px-pool-example">
-        <div class="px-math">8 × 95,000 <span>RWF</span></div>
-        <h3>Rwanda Pod Full — eight</h3>
-        <p>95,000 RWF each at the standard Pod Full rate — a pod of 8 with a real coach, a weekly book review, and feedback every 8 days in the rotation. Pod Lite is 50,000 RWF each.</p>
+        <div class="px-math">8 <span>people</span></div>
+        <h3>Pod Full — eight</h3>
+        <p>A pod of 8 with a real coach, a weekly book review, and feedback every 8 days in the rotation — the lightest per-person quote there is.</p>
       </div>
     </div>
     <div class="px-pool-rules">
-      <div><b>Same price inside a pod</b><p>Everyone in the same pod pays the same. No mixed prices in the same room.</p></div>
+      <div><b>Same rate inside a pod</b><p>Everyone in the same pod pays the same. No mixed rates in the same room.</p></div>
       <div><b>Matched, not just grouped</b><p>Pods are built by level and schedule first, budget second — so the book review works for everyone.</p></div>
       <div><b>If someone leaves</b><p>The pod doesn’t collapse on you. You’re merged into another pod or offered 1:1 Lite.</p></div>
     </div>
@@ -448,16 +445,16 @@
   <section class="px-faq">
     <h2>Questions people usually ask</h2>
     <div class="px-faq-grid">
-      <div class="px-faq-item"><h3>“I can only afford $100 a month. Is there anything for me?”</h3><p>Yes — that’s exactly what a <strong>pooled pod</strong> is for. At $100 you join a pod of four diaspora learners (4 × $100) and the pod launches at $400 together.</p></div>
-      <div class="px-faq-item"><h3>“Why is pod feedback on a rotation, not every day?”</h3><p>Because a real reply takes real time — listening, thinking, and replying properly. The rotation <strong>caps the coach’s load at one deep reply a day</strong>, so your spotlight reply is thorough instead of rushed, and the pod price can stay low.</p></div>
+      <div class="px-faq-item"><h3>“What if I can’t do it alone?”</h3><p>That’s exactly what a <strong>pooled pod</strong> is for. Bring people you know — or ask about joining a pod that is forming — and the coaching is split between you.</p></div>
+      <div class="px-faq-item"><h3>“Why is pod feedback on a rotation, not every day?”</h3><p>Because a real reply takes real time — listening, thinking, and replying properly. The rotation <strong>caps the coach’s load at one deep reply a day</strong>, so your spotlight reply is thorough instead of rushed, and a real coach can stay within reach.</p></div>
       <div class="px-faq-item"><h3>“Can I start Lite and move up?”</h3><p>Yes. Lite is the on-ramp. Move to Full when you want daily feedback and a weekly call — and step back down to Lite in a busy season <strong>instead of quitting</strong>.</p></div>
-      <div class="px-faq-item"><h3>“How do I start, and how do I pay?”</h3><p>Start with a <strong>free intro chat — send a voice note</strong> on WhatsApp. We check your level and which offering fits, and payment is sorted in that chat before coaching begins.</p></div>
+      <div class="px-faq-item"><h3>“How do I start, and how do I pay?”</h3><p>Start with your <strong>intro <a class="loom-link" href="https://www.loom.com" target="_blank" rel="noopener">Loom</a></strong> — record up to 5 minutes introducing yourself in English and send the link on WhatsApp. I watch it, reply with what I heard, and in our free intro chat you get your quote and we sort payment there — before coaching begins.</p></div>
     </div>
   </section>
 
   
 
-  <p class="px-foot">Prices are monthly. Rwanda (local) prices are shown in RWF; diaspora prices in USD. Pod prices are per person unless a pooled pod is shown.</p>
+  <p class="px-foot">Programs run monthly. Your rate is quoted in your intro chat and locked when you enroll — it does not change under you.</p>
 </div>
 
   <h2>Questions</h2>
@@ -500,24 +497,6 @@
   <footer>🤔 Nelly Sugu · English Fluency Coach</footer>
 </div>
 
-<script>
-(function(){
-  var root=document.getElementById('pricing');
-  if(!root) return;
-  var btnD=document.getElementById('btnDiaspora'), btnL=document.getElementById('btnLocal');
-  var title=document.getElementById('marketTitle'), sub=document.getElementById('marketSub');
-  function setMarket(local){
-    root.querySelectorAll('[data-price]').forEach(function(el){
-      el.textContent = local ? el.getAttribute('data-l') : el.getAttribute('data-d');
-    });
-    btnD.setAttribute('aria-pressed', local ? 'false' : 'true');
-    btnL.setAttribute('aria-pressed', local ? 'true' : 'false');
-    title.textContent = local ? 'Rwanda \u2014 Local' : 'Diaspora';
-    sub.textContent = local ? 'In Rwanda \u2014 priced in Rwandan francs.' : 'Outside Rwanda \u2014 priced in US dollars.';
-  }
-  btnD.addEventListener('click', function(){ setMarket(false); });
-  btnL.addEventListener('click', function(){ setMarket(true); });
-})();
-</script>
+
 </body>
 </html>
