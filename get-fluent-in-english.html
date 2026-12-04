@@ -202,6 +202,13 @@
 .px .px-card{ padding:24px 20px; }
 .px img{ max-width:100%; }
 
+
+/* --- Sticky intro CTA bar --- */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#173a2a;color:#f5efe3;box-shadow:0 -4px 18px rgba(0,0,0,.18);transform:translateY(110%);transition:transform .28s ease}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-cta span{font-size:.95rem;font-weight:600;line-height:1.25}
+.sticky-cta a{flex:0 0 auto;background:#e8c37e;color:#173a2a;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px;font-size:.92rem;white-space:nowrap}
+@media (max-width:520px){.sticky-cta span{font-size:.85rem}.sticky-cta a{padding:9px 13px}}
 </style>
 </head>
 <body>
@@ -497,5 +504,34 @@
 </div>
 
 
+
+<div class="sticky-cta" id="stickyCta" aria-hidden="true">
+  <span>Start with your intro voice note</span>
+  <a href="https://wa.me/17744344547?text=Hi!%20Here%27s%20my%20intro%20voice%20note%20%F0%9F%91%87" target="_blank" rel="noopener">Send it on WhatsApp →</a>
+</div>
+
+<script>
+(function(){
+  var bar = document.getElementById('stickyCta');
+  var heroCta = document.querySelector('a.cta');
+  var pageCtas = Array.prototype.slice.call(document.querySelectorAll('.px-cta, .cta'));
+  var heroGone = false, ctaVisible = false;
+  function update(){
+    var show = heroGone && !ctaVisible;
+    bar.classList.toggle('show', show);
+    bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(es){ heroGone = !es[0].isIntersecting; update(); }, {rootMargin: '0px 0px -10% 0px'}).observe(heroCta);
+    var seen = new Map();
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ seen.set(e.target, e.isIntersecting); });
+      ctaVisible = Array.prototype.some.call(seen.values(), function(v){ return v; });
+      update();
+    }, {rootMargin: '-8% 0px -8% 0px'});
+    pageCtas.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
 </body>
 </html>
